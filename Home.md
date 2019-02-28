@@ -1,4 +1,4 @@
-# Deutsche H5P Üebersetzungscommunity - Wiki
+# Deutsche H5P Übersetzungscommunity - Wiki
 
 In diesem Wiki werden die Aktivitäten auf https://deutsche-h5p-uebersetzungscommunity.tk dokumentiert und koordiniert. Jeder kann mitarbeiten - auch an diesem Wiki!
 
