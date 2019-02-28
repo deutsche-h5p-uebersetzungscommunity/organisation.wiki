@@ -1,6 +1,6 @@
 # Deutsche H5P Üebersetzungscommunity - Wiki
 
-In diesem Wiki werden die Aktivitäten auf https://deutsche-h5p-uebersetzungscommunity.tk dokumentiert und koordiniert.
+In diesem Wiki werden die Aktivitäten auf https://deutsche-h5p-uebersetzungscommunity.tk dokumentiert und koordiniert. Jeder kann mitarbeiten - auch an diesem Wiki!
 
 ## Einführung
 
@@ -8,8 +8,11 @@ Die "Deutsche H5P Übersetzungscommunity" ist - wie der Name schon sagt - ein Co
 
 ## Mitarbeit
 
-* Grundsätzlich können alle an dem Projekt mitarbeiten. Dafür muss man sich bei https://deutsche-h5p-uebersetzungscommunity.tk/accounts/register/ registrieren. Dann kann man **Änderungsvorschläge einreichen**.
-* Es empfiehlt sich, jeweils **an einer Bibliothek zu arbeiten** (Komponente bzw. Component im Weblate-Jargon) und wenn man zufrieden ist, den Administrator über die Kontakt-Funktion zu melden, dass ein Review der Änderungen erfolgen soll und sie an die Entwickler übermittelt werden können.
+* Grundsätzlich können alle an dem Projekt mitarbeiten. Dafür muss man sich bei https://deutsche-h5p-uebersetzungscommunity.tk/accounts/register/ (Echtnamen!) registrieren. Dann kann man **Änderungsvorschläge einreichen**.
+* Da H5P ein Open Source-Projekt ist, stehen alle eingereichten Änderungen unter der selben (Open Source-)Lizenz wie die jeweiligen Bibliotheken.
+* **Die Namen und E-Mail-Adresse des Beitragenden werden bei der Übermittlung an die Entwickler mitübertragen und bleiben im Beschreibungstext der Änderung.**
+* Es empfiehlt sich, jeweils **an einer Bibliothek zu arbeiten** (Komponente bzw. Component im Weblate-Jargon) und wenn man zufrieden ist, den Administrator über ein Issue im [GitHub Issue Tracker](https://github.com/deutsche-h5p-uebersetzungscommunity/organisation/issues) oder die [Kontakt-Funktion der Webseite](https://deutsche-h5p-uebersetzungscommunity.tk/contact/) zu melden, dass ein Review der Änderungen erfolgen soll und sie an die Entwickler übermittelt werden können.
+* Bitte hier im Wiki eintragen, welche Bibliotheken wann bearbeitet wurden, damit kein Chaos ausbricht.
 * Wenn sich jemand als verlässlich erwiesen hat, können auch Rechte erteilt werden, mit denen man **Änderungen direkt speichern** kann. Die Übermittlung an die Entwickler (Pull Request) muss jedoch weiterhin vom Administrator angestoßen werden.
 
 ## Derzeitige Probleme an der H5P-Übersetzung
