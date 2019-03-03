@@ -6,6 +6,7 @@
 * h5p-accordion (Pull Request, 1.3.19)
 * h5p-column (Pull Request, 2.3.19)
 * h5p-dialogcards (übersetzt am 3.3.19; Bitte um Review!)
+* h5p-Audio (Pull Request, 3.3.)
 
 # Derzeit nicht in Weblate übersetzbar:
 
