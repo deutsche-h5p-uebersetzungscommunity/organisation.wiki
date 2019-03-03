@@ -5,6 +5,7 @@
 * h5p-blanks (28.2.19: größtenteils reviewed, kleine Änderungen nötig)
 * h5p-accordion (Pull Request, 1.3.19)
 * h5p-column (Pull Request, 2.3.19)
+* h5p-dialogcards (übersetzt am 3.3.19; Bitte um Review!)
 
 # Derzeit nicht in Weblate übersetzbar:
 
