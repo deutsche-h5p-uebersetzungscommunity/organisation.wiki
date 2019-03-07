@@ -2,7 +2,7 @@
 * h5p-drag-text (Pull Request, 25.2.19)
 * h5p-drag-question (Pull Request, 28.2.19)
 * h5p-editor-drag-question (Pull Request, 28.2.19)
-* h5p-blanks (28.2.19: größtenteils reviewed, kleine Änderungen nötig)
+* h5p-blanks (28.2.19: größtenteils reviewed, 7.3. PR)
 * h5p-accordion (Pull Request, 1.3.19)
 * h5p-column (Pull Request, 2.3.19)
 * h5p-dialogcards (übersetzt am 3.3.19; Bitte um Review!)
