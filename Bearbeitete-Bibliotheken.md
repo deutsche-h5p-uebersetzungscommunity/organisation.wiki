@@ -8,6 +8,7 @@
 * h5p-dialogcards (übersetzt am 3.3.19; Bitte um Review!)
 * h5p-Audio (Pull Request, 3.3.)
 * h5p-Video (PR, 7.3.)
+* h5p-dictation (PR, 7.3.)
 
 # Derzeit nicht in Weblate übersetzbar:
 
