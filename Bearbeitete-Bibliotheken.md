@@ -11,6 +11,7 @@
 * h5p-dictation (PR, 7.3.)
 * h5p-text-input-field (PR, 8.3.)
 * h5p-mark-the-words (PR, 8.3.)
+* h5p-summary (8.3., Review nötig!)
 
 # Derzeit nicht in Weblate übersetzbar:
 
