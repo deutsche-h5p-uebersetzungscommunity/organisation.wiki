@@ -13,6 +13,7 @@
 * h5p-mark-the-words (PR, 8.3.)
 * h5p-summary (8.3., Review nötig!)
 * h5p-simple-multiple-choice (9.3. PR)
+* h5p-image-hotspots (10.3. PR)
 
 # Derzeit nicht in Weblate übersetzbar:
 
