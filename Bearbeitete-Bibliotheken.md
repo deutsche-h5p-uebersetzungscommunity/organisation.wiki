@@ -1,20 +1,25 @@
-* h5p-agamotto (Pull Request, 26.2.19)
-* h5p-drag-text (Pull Request, 25.2.19)
-* h5p-drag-question (Pull Request, 28.2.19)
-* h5p-editor-drag-question (Pull Request, 28.2.19)
-* h5p-blanks (28.2.19: größtenteils reviewed, 7.3. PR)
-* h5p-accordion (Pull Request, 1.3.19)
-* h5p-column (Pull Request, 2.3.19)
-* h5p-dialogcards (übersetzt am 3.3.19; Bitte um Review!)
-* h5p-Audio (Pull Request, 3.3.)
-* h5p-Video (PR, 7.3.)
-* h5p-dictation (PR, 7.3.)
-* h5p-text-input-field (PR, 8.3.)
-* h5p-mark-the-words (PR, 8.3.)
+erledigt:
+* h5p-agamotto (Pull Request, 26.2.19, angenommen)
+* h5p-drag-text (Pull Request, 25.2.19, angenommen)
+* h5p-drag-question (Pull Request, 28.2.19, angenommen)
+* h5p-editor-drag-question (Pull Request, 28.2.19, angenommen)
+* h5p-blanks (28.2.19: größtenteils reviewed, 7.3. PR, angenommen)
+* h5p-accordion (Pull Request, 1.3.19, angenommen)
+* h5p-column (Pull Request, 2.3.19, angenommen)
+* h5p-Audio (Pull Request, 3.3., angenommen)
+* h5p-Video (PR, 7.3., angenommen)
+* h5p-dictation (PR, 7.3., angenommen)
+* h5p-text-input-field (PR, 8.3., angenommen)
+* h5p-mark-the-words (PR, 8.3., angenommen)
+* h5p-simple-multiple-choice (9.3. PR, angenommen)
+* h5p-image-hotspots (10.3. PR, angenommen)
+
+Ausstehende Pull Requests:
 * h5p-summary (8.3., PR am 15.3.)
-* h5p-simple-multiple-choice (9.3. PR)
-* h5p-image-hotspots (10.3. PR)
-h5p-single-choice-set (15.3., Review nötig)
+
+in Arbeit:
+* h5p-dialogcards (übersetzt am 3.3.19; Bitte um Review!)
+* h5p-single-choice-set (15.3., Review nötig)
 
 # Derzeit nicht in Weblate übersetzbar:
 
