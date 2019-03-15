@@ -11,7 +11,7 @@
 * h5p-dictation (PR, 7.3.)
 * h5p-text-input-field (PR, 8.3.)
 * h5p-mark-the-words (PR, 8.3.)
-* h5p-summary (8.3., Review nötig!)
+* h5p-summary (8.3., PR am 15.3.)
 * h5p-simple-multiple-choice (9.3. PR)
 * h5p-image-hotspots (10.3. PR)
 h5p-single-choice-set (15.3., Review nötig)
