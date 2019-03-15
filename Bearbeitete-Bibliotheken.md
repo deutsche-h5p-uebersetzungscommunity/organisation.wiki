@@ -25,3 +25,13 @@ in Arbeit:
 
 * h5p-interactive-video, h5p-branching-scenario (Export der Daten führt nicht zu 100% der gleichen Struktur wie im Original, deshalb derzeit noch nicht als Komponente in Weblate)
 * h5p-image-pair und h5p-image-sequencing (Repository liegt nicht in GitHub sondern in GitLab, keine automatischen Pull Request möglich, deshalb nicht als Komponente aktiviert)
+* keine Übersetzungsdateien erzeugt, obwohl grundsätzlich möglich (semantics.json vorhanden): 
+   * h5p-boardgame
+   * h5p-shape
+   * h5p-nil
+   * h5p-twitter-user-feed
+   * h5p-counter
+   * h5p-facebook-page-feed
+   * h5p-image-multiple-hotspot-question
+   * h5p-personality-quiz
+   * h5p-go-to-scene
