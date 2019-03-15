@@ -14,6 +14,7 @@
 * h5p-summary (8.3., Review nötig!)
 * h5p-simple-multiple-choice (9.3. PR)
 * h5p-image-hotspots (10.3. PR)
+h5p-single-choice-set (15.3., Review nötig)
 
 # Derzeit nicht in Weblate übersetzbar:
 
