@@ -13,12 +13,12 @@ erledigt:
 * h5p-mark-the-words (PR, 8.3., angenommen)
 * h5p-simple-multiple-choice (9.3. PR, angenommen)
 * h5p-image-hotspots (10.3. PR, angenommen)
+* h5p-dialogcards (übersetzt am 3.3.19; Teilweise angenommen)
 
 Ausstehende Pull Requests:
 * h5p-summary (8.3., PR am 15.3.)
 
 in Arbeit:
-* h5p-dialogcards (übersetzt am 3.3.19; Bitte um Review!)
 * h5p-single-choice-set (15.3., Review nötig)
 
 # Derzeit nicht in Weblate übersetzbar:
