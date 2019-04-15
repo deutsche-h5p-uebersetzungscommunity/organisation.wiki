@@ -17,6 +17,8 @@ erledigt:
 
 Ausstehende Pull Requests:
 * h5p-summary (8.3., PR am 15.3.)
+* h5p-image-slider (15.4.)
+* h5p-image-slide (15.4)
 
 in Arbeit:
 * h5p-single-choice-set (15.3., Review nötig)
