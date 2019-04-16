@@ -4,7 +4,6 @@ erledigt:
 * h5p-drag-question (Pull Request, 28.2.19, angenommen)
 * h5p-editor-drag-question (Pull Request, 28.2.19, angenommen)
 * h5p-blanks (28.2.19: größtenteils reviewed, 7.3. PR, angenommen)
-* h5p-branching-question (Vorschlag, 16.4.19)
 * h5p-accordion (Pull Request, 1.3.19, angenommen)
 * h5p-column (Pull Request, 2.3.19, angenommen)
 * h5p-Audio (Pull Request, 3.3., angenommen)
@@ -23,6 +22,7 @@ Ausstehende Pull Requests:
 
 in Arbeit:
 * h5p-single-choice-set (15.3., Review nötig)
+* h5p-branching-question (16.4.19, Review nötig)
 
 # Derzeit nicht in Weblate übersetzbar:
 
