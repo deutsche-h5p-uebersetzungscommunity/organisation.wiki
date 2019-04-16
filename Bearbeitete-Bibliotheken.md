@@ -9,14 +9,14 @@ erledigt:
 * h5p-Audio (Pull Request, 3.3., angenommen)
 * h5p-Video (PR, 7.3., angenommen)
 * h5p-dictation (PR, 7.3., angenommen)
-* h5p-text-input-field (PR, 8.3., angenommen)
 * h5p-mark-the-words (PR, 8.3., angenommen)
 * h5p-simple-multiple-choice (9.3. PR, angenommen)
 * h5p-image-hotspots (10.3. PR, angenommen)
-* h5p-dialogcards (übersetzt am 3.3.19; Teilweise angenommen)
+* h5p-dialogcards (übersetzt am 3.3.19; angenommen)
+* h5p-summary (8.3., PR am 15.3., angenommen)
 
 Ausstehende Pull Requests:
-* h5p-summary (8.3., PR am 15.3.)
+* h5p-text-input-field (PR, 16.4.)
 * h5p-image-slider (15.4.)
 * h5p-image-slide (15.4)
 
