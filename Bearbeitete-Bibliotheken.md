@@ -19,10 +19,10 @@ Ausstehende Pull Requests:
 * h5p-text-input-field (PR, 16.4.)
 * h5p-image-slider (15.4.)
 * h5p-image-slide (15.4)
+* h5p-branching-question (20.4.19)
 
 in Arbeit:
 * h5p-single-choice-set (15.3., Review nötig)
-* h5p-branching-question (16.4.19, Review nötig)
 
 # Derzeit nicht in Weblate übersetzbar:
 
