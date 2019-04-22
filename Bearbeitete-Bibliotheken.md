@@ -29,6 +29,7 @@ Ausstehende Pull Requests:
 * h5p-Go-to-question (22.4.19)
 * h5p-iv-Hotspot (22.4.19)
 * h5p-link (22.4.19)
+* h5p-Memory-game (22.4.19)
 
 in Arbeit:
 
