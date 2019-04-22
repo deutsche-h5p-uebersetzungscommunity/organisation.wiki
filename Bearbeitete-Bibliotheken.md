@@ -23,6 +23,7 @@ Ausstehende Pull Requests:
 * h5p-Image-juxtaposition (21.4.19)
 * h5p-single-choice-set (21.4.19)
 * h5p-Editor-Image-Hotspot-question (22.4.19)
+* h5p-Image-Hotspot-question (22.4.19)
 
 in Arbeit:
 
