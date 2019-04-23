@@ -14,9 +14,10 @@ erledigt:
 * h5p-image-hotspots (10.3. PR, angenommen)
 * h5p-dialogcards (übersetzt am 3.3.19; angenommen)
 * h5p-summary (8.3., PR am 15.3., angenommen)
+* h5p-text-input-field (PR, 16.4., angenommen)
 
 Ausstehende Pull Requests:
-* h5p-text-input-field (PR, 16.4.)
+
 * h5p-image-slider (15.4.)
 * h5p-image-slide (15.4)
 * h5p-branching-question (20.4.19)
@@ -30,6 +31,7 @@ Ausstehende Pull Requests:
 * h5p-iv-Hotspot (22.4.19)
 * h5p-link (22.4.19)
 * h5p-Memory-game (22.4.19)
+* h5p-multi-choice (23.4.19)
 
 in Arbeit:
 
