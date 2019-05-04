@@ -33,6 +33,8 @@ Ausstehende Pull Requests:
 
 * h5p-image-slider (15.4.)
 * h5p-image-slide (15.4)
+* h5p-arithmetic-quiz (4.5.)
+* h5p-editor-duration (4.5.)
 
 in Arbeit:
 
