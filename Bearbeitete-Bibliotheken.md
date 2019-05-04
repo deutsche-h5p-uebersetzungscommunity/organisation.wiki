@@ -36,6 +36,13 @@ Ausstehende Pull Requests:
 * h5p-arithmetic-quiz (4.5.)
 * h5p-editor-duration (4.5.)
 * h5p-editor-timecode (4.5.)
+* h5p-exportable-text-area (4.5.)
+* h5p-iframe-embed (4.5.)
+* h5p-open-ended-question (4.5.)
+* h5p-standard-page (4.5.)
+* h5p-table (4.5.)
+* h5p-chart (4.5.)
+* h5p-collage (4.5.)
 
 in Arbeit:
 
