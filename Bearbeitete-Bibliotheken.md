@@ -45,6 +45,7 @@ Ausstehende Pull Requests:
 * h5p-collage (4.5.)
 * h5p-course-presentation (7.5.)
 * h5p-editor-course-presentation (7.5.)
+* h5p-editor-question-set-textual-editor (7.5.)
 
 in Arbeit:
 
