@@ -28,11 +28,6 @@ erledigt:
 * h5p-single-choice-set (21.4.19)
 * h5p-branching-question (20.4.19)
 * h5p-Image-juxtaposition (21.4.19)
-
-Ausstehende Pull Requests:
-
-* h5p-image-slider (15.4.)
-* h5p-image-slide (15.4)
 * h5p-arithmetic-quiz (4.5.)
 * h5p-editor-duration (4.5.)
 * h5p-editor-timecode (4.5.)
@@ -41,12 +36,17 @@ Ausstehende Pull Requests:
 * h5p-open-ended-question (4.5.)
 * h5p-standard-page (4.5.)
 * h5p-table (4.5.)
-* h5p-chart (4.5.)
 * h5p-collage (4.5.)
 * h5p-course-presentation (7.5.)
 * h5p-editor-course-presentation (7.5.)
 * h5p-editor-question-set-textual-editor (7.5.)
 * h5p-editor-single-choice-set-textual-editor (7.5.)
+
+Ausstehende Pull Requests:
+
+* h5p-image-slider (15.4.)
+* h5p-image-slide (15.4)
+* h5p-chart (4.5.)
 
 in Arbeit:
 
