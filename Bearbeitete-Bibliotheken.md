@@ -47,6 +47,7 @@ Ausstehende Pull Requests:
 
 * h5p-image-slider (15.4.)
 * h5p-image-slide (15.4)
+* h5p-question-set (17.5.)
 
 in Arbeit:
 
