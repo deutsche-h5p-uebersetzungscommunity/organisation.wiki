@@ -42,12 +42,12 @@ erledigt:
 * h5p-editor-question-set-textual-editor (7.5.)
 * h5p-editor-single-choice-set-textual-editor (7.5.)
 * h5p-chart (4.5.)
+* h5p-question-set (17.5.)
 
 Ausstehende Pull Requests:
 
 * h5p-image-slider (15.4.)
 * h5p-image-slide (15.4)
-* h5p-question-set (17.5.)
 
 in Arbeit:
 
