@@ -48,6 +48,7 @@ Ausstehende Pull Requests:
 
 * h5p-image-slider (15.4.)
 * h5p-image-slide (15.4)
+* h5p-editor-summary-textual-editor (2.6.)
 
 in Arbeit:
 
