@@ -50,6 +50,7 @@ Ausstehende Pull Requests:
 * h5p-image-slider (15.4.)
 * h5p-image-slide (15.4)
 * h5p-editor-audio-recorder (13.7.)
+* h5p-documentation-tool (13.7.)
 
 in Arbeit:
 
