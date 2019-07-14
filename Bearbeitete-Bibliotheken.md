@@ -52,6 +52,7 @@ Ausstehende Pull Requests:
 * h5p-editor-audio-recorder (13.7.)
 * h5p-documentation-tool (13.7.)
 * h5p-editor-interactive-video (13.7.)
+* H5P-Image-Hotspots (14.7.)
 
 in Arbeit:
 
