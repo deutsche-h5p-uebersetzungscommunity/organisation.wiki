@@ -53,6 +53,7 @@ Ausstehende Pull Requests:
 
 * h5p-image-slider (15.4.)
 * h5p-image-slide (15.4)
+* h5p-timeline (15.6.)
 
 in Arbeit:
 
