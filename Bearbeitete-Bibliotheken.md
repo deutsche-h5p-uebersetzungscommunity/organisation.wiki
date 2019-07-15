@@ -44,15 +44,15 @@ erledigt:
 * h5p-chart (4.5.)
 * h5p-question-set (17.5.)
 * h5p-editor-summary-textual-editor (2.6.)
+* h5p-editor-audio-recorder (13.7.)
+* h5p-documentation-tool (13.7.)
+* h5p-editor-interactive-video (13.7.)
+* H5P-Image-Hotspots (14.7.)
 
 Ausstehende Pull Requests:
 
 * h5p-image-slider (15.4.)
 * h5p-image-slide (15.4)
-* h5p-editor-audio-recorder (13.7.)
-* h5p-documentation-tool (13.7.)
-* h5p-editor-interactive-video (13.7.)
-* H5P-Image-Hotspots (14.7.)
 
 in Arbeit:
 
