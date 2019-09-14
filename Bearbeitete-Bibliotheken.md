@@ -58,6 +58,7 @@ Ausstehende Pull Requests:
 * h5p-questionnaire (14.9.19)
 * h5p-three-image (14.9.19)
 * h5p-editor-three-image (14.9.19)
+* h5p-editor-collage (14.9.19)
 
 in Arbeit:
 
