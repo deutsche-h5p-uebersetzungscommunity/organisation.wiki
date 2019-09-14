@@ -59,6 +59,8 @@ Ausstehende Pull Requests:
 * h5p-three-image (14.9.19)
 * h5p-editor-three-image (14.9.19)
 * h5p-editor-collage (14.9.19)
+* h5p-speak-the-words (14.9.19)
+* h5p-speak-the-set (14.9.19)
 
 in Arbeit:
 
