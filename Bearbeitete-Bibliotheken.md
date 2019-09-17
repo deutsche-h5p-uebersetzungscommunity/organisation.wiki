@@ -66,8 +66,7 @@ in Arbeit:
 
 # Derzeit nicht in Weblate übersetzbar:
 
-* h5p-interactive-video, h5p-branching-scenario (Export der Daten führt nicht zu 100% der gleichen Struktur wie im Original, deshalb derzeit noch nicht als Komponente in Weblate)
-* h5p-image-pair und h5p-image-sequencing (Repository liegt nicht in GitHub sondern in GitLab, keine automatischen Pull Request möglich, deshalb nicht als Komponente aktiviert)
+* h5p-image-pair, h5p-image-sequencing, h5p-find-the-words (Repository liegt nicht in GitHub sondern in GitLab, keine automatischen Pull Request möglich, deshalb nicht als Komponente aktiviert)
 * keine Übersetzungsdateien erzeugt, obwohl grundsätzlich möglich (semantics.json vorhanden): 
    * h5p-boardgame
    * h5p-shape
